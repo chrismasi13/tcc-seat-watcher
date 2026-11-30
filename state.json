@@ -62,5 +62,13 @@
     "term": "2027 Spring",
     "status": "Open",
     "found": true
+  },
+  "PSYC-2301-11001": {
+    "alerts_sent": 1,
+    "open": 14,
+    "capacity": 30,
+    "term": "2027 Spring",
+    "status": "Open",
+    "found": true
   }
 }
