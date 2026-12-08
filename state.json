@@ -70,5 +70,13 @@
     "term": "2027 Spring",
     "status": "Open",
     "found": true
+  },
+  "BIOL-2402-52004": {
+    "alerts_sent": 0,
+    "open": 0,
+    "capacity": 24,
+    "term": "2027 Spring",
+    "status": "Closed",
+    "found": true
   }
 }
