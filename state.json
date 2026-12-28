@@ -78,5 +78,13 @@
     "term": "2027 Spring",
     "status": "Closed",
     "found": true
+  },
+  "PHIL-1304-86008": {
+    "alerts_sent": 0,
+    "open": 0,
+    "capacity": 30,
+    "term": "2027 Spring",
+    "status": "Closed",
+    "found": true
   }
 }
