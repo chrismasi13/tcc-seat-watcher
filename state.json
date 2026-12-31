@@ -86,5 +86,29 @@
     "term": "2027 Spring",
     "status": "Closed",
     "found": true
+  },
+  "PHIL-2306-86004": {
+    "alerts_sent": 0,
+    "open": 0,
+    "capacity": 30,
+    "term": "2027 Spring",
+    "status": "Closed",
+    "found": true
+  },
+  "PHIL-2306-86003": {
+    "alerts_sent": 0,
+    "open": 0,
+    "capacity": 30,
+    "term": "2027 Spring",
+    "status": "Closed",
+    "found": true
+  },
+  "PHIL-2306-86009": {
+    "alerts_sent": 0,
+    "open": 0,
+    "capacity": 30,
+    "term": "2027 Spring",
+    "status": "Closed",
+    "found": true
   }
 }
